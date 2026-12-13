@@ -100,7 +100,7 @@ export const portfolioData = {
      * Drop your headshot into `public/profile.jpg` and set this to `'/profile.jpg'`.
      * Leave empty (`''`) to render the clean geometric developer frame placeholder.
      */
-    profileImageUrl: '../public/profile.jpg',
+    profileImageUrl:'https://avatars.githubusercontent.com/u/106639889?v=4',
     /**
      * Drop your PDF resume into `public/resume.pdf` and set this to `'/resume.pdf'`.
      * Leave empty (`''`) to open the interactive printable Resume Preview modal.
